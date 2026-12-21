@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.cursor
+rows.json
+pred.json
+verdicts.csv
+hf_models*.csv
+*.jsonl
+bundle/
+.env
