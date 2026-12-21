@@ -127,6 +127,11 @@ python3 -m unittest discover -s tests -t .
 The scoring model was trained with [19th](https://19th.com). The bundle in `model/` carries its own
 Apache-2.0 license file.
 
+## License
+
+The code in this repo is under the MIT license, see `LICENSE`. The model bundle in `model/` keeps
+its own Apache-2.0 license.
+
 ## Trade notes
 
 If you work on model supply-chain security, or you just want to play with this, open an issue or
